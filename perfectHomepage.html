@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfect build </title>
+    <link href="./perfectHomepage.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <section class="header">
+         <nav class="logo">
+            <a href="#"><h4>Digitek</h4></a>
+         <div class="nav-links" id="navLinks">
+            <i class="fa-solid fa-square-xmark" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">COURSE</a></li>
+                <li><a href="#">BLOG</a></li>
+                <li><a href="#">CONTACT</a></li> 
+            </ul>
+         </div>
+          <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+         </nav>
+<div class="text-box">
+    <h1>World's Biggest University</h1>
+    <p>Making Website is now one of the easiest thing in the world, this has a lot o impact in the world of frentend since people 
+        won't have to be over dependent on HTML and CSS anymore, we have the likes of wordpress </p>
+        <a href="#">Visit us to know more</a>
+</div>
+    </section>
+    <!---course-->
+    <section class="course">
+        <h1>Courses we offer</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+    </section>
+    <div class="row">
+    <div class="course-col">
+        <h3>Intermediate</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+            Consequuntur iure perspiciatis provident porro ad. Commodi cum aut natus! Corporis soluta ab, 
+            optio ad esse nisi aut porro cum odit sequi!</p>
+    </div>
+    <div class="course-col">
+        <h3>Intermediate</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+            Consequuntur iure perspiciatis provident porro ad. Commodi cum aut natus! Corporis soluta ab, 
+            optio ad esse nisi aut porro cum odit sequi!</p>
+    </div>
+    <div class="course-col">
+        <h3>Intermediate</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+            Consequuntur iure perspiciatis provident porro ad. Commodi cum aut natus! Corporis soluta ab, 
+            optio ad esse nisi aut porro cum odit sequi!</p>
+    </div>
+    </div>
+    <!--campus-->
+    <section class="campus">
+        <h1>Our Global Campus</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div class="row">
+        <div class="campus-col">
+            <img src="https://picsum.photos/200/300">
+            <div class="layer">
+                <H3>Division</H3>
+            </div>
+        </div>
+        <div class="campus-col">
+            <img src="https://picsum.photos/200/300">
+            <div class="layer">
+                <H3>Department</H3>
+            </div>
+        </div>
+         <div class="campus-col">
+            <img src="https://picsum.photos/200/300">
+            <div class="layer">
+                <H3>Faculty</H3>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!----Facilities---->
+    <section class="facilities">
+        <h1>Our facilities</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        <div class="row">
+            <div class="facilities-col">
+                <img src="https://picsum.photos/200/300">
+                <h3>World Library</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="https://picsum.photos/200/300">
+                <h3>Stadium</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="https://picsum.photos/200/300">
+                <h3>Staff room</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+        </div>
+    </section>
+
+    <!---Testimonials-->
+    <section class="testimonials">
+        <h1>What Our Student Says</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+    <div class="row">
+        <div class="testimonial-col">
+            <img src="https://picsum.photos/200/300">
+        <div>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Eos aperiam officiis asperiores animi quos nemo maiores repellat, 
+                rem aliquid impedit culpa! Iusto cum natus debitis aliquam dignissimos 
+                quaerat, omnis eius?</p>
+            <h3>Kelly</h3>
+            </div>
+        </div>
+        <div class="testimonial-col">
+            <img src="https://picsum.photos/200/300">
+        <div>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Eos aperiam officiis asperiores animi quos nemo maiores repellat, 
+                rem aliquid impedit culpa! Iusto cum natus debitis aliquam dignissimos 
+                quaerat, omnis eius?</p>
+            <h3>Bayo</h3>
+            </div>
+        </div>
+        </div>
+        </section>
+
+        <!--Call to Action-->
+        <section class="cta">
+            <h1>Enroll for various Online Courses Anywhere from the world</h1>
+            <a href="#" class="hero-btn">CONTACT US</a>
+        </section>
+
+    <!---Footer--->
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+            Necessitatibus laboriosam, dolores nisi libero sit amet maiores, corporis aspernatur suscipit, 
+            eos quasi blanditiis animi?  Dolorum quidem deserunt officiis ipsum sunt repudiandae?</p>
+            <div class="icons">
+
+            </div>
+            <p>Made with <i></i> by Kelly</p>
+    </section>
+
+    <!-----Javascript for toggle menu------>
+
+    <script>
+        var navLinks= document.getElementById("navLinks")
+        function showMenu(){
+            navLinks.style.right="0";
+        }
+        function hideMenu(){
+            navLinks.style.right="-200px";
+        }
+    </script>
+</body>
+</html>
